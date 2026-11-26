@@ -1,4 +1,4 @@
-# EFEKTA-CO2-Smart-Monitor
+# EFEKTA Air Quality Station 2/2C/2O
 
 Sprut.hub Wiki | Добавление кастомных шаблонов - https://clck.ru/362h5z
 
@@ -6,16 +6,5 @@ Sprut.hub Wiki | Добавление кастомных шаблонов - http
 
 Продажа DIY Устройств - https://t.me/diydevmart
 
-Описание: https://telegra.ph/Datchik-uglekislogo-gaza-EFEKTA-CO2-Smart-Monitor--Zigbee-30-04-21
+Описание: http://efektalab.com/EFEKTA_Air_Quality_Station2/
 
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/01.png) 
-
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/02.png) 
-
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/03.png) 
-
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/04.png) 
-
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/05.jpg) 
-
-![EFEKTA CO2 Smart Monitor](https://raw.githubusercontent.com/smartboxchannel/EFEKTA-CO2-Smart-Monitor/main/Images/06.jpg) 
