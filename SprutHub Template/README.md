@@ -6,4 +6,4 @@ Sprut.hub Wiki | Добавление кастомных шаблонов - http
 
 Продажа DIY Устройств - https://t.me/diydevmart
 
-Описание: https://telegra.ph/Datchik-uglekislogo-gaza-EFEKTA-CO2-Smart-Monitor--Zigbee-30-04-21
+Описание: http://efektalab.com/Efekta_CO2_Smart_Monitor
